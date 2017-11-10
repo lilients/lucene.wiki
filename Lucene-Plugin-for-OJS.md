@@ -4,4 +4,5 @@ This plugin uses Solr 6.6.0 ([documentation](https://lucene.apache.org/solr/guid
 * [download Solr](http://lucene.apache.org/solr/downloads.html)
 * unzip it into /plugins/generic/solr/lib: `unzip -q solr-6.6.0.zip -d /plugins/generic/solr/lib`
 * start Solr: `solr-6.6.0/bin/solr start`
+* check if Solr is running at http://localhost:8983/solr/
 
